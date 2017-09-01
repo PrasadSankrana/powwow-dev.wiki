@@ -1,2 +1,2 @@
-[[Home]]
-[[setup-for-dev-environment]]
+-[[Home]]
+-[[SetUp]]
