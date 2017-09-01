@@ -5,6 +5,6 @@
 ### List Of Existing Friends
 ### Delete or Unfriend
 ##Mocks
-MockFlow version of [frinds.www](friends-mock)
+MockFlow version of [Friends-Mock](frinds.www)
 ##Key-Features
 _todo_
