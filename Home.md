@@ -2,4 +2,4 @@ Welcome to the powwow-dev wiki!
 
 This is the place where we are going to **document** and manage **development level tasks** for powwow dev team.
 
-![powwow logo](https://drive.google.com/open?id=0B8isIsNq5sARS0x5TlZMOHBqTFU)
+![powwow](https://drive.google.com/open?id=0B8isIsNq5sARS0x5TlZMOHBqTFU)
