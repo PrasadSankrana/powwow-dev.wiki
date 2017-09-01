@@ -7,4 +7,4 @@ The Technologies used for development of powwow :
 * _TODO_
 # A walk through of Set_Up
 1) To setup Tomcat visit official website here: http://tomcat.apache.org  
-2) Screen shot to download specific tomcat version: 
+2) Screen shot to download specific tomcat version: ![tomcat version download image](powwow-images/tomcatdownload.png)
