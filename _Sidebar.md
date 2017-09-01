@@ -2,6 +2,7 @@
 - [[setup for dev environment]]
 - [[key features of the app]]
 - [[Landing pages]]
+- [[Backend]]
 - [[chatRoom]]
 - [[Friends]]
 - [[Profile]]
