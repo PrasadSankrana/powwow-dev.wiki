@@ -8,3 +8,5 @@ The Technologies used for development of powwow :
 # A walk through of Set_Up
 1) To setup Tomcat visit official website here: http://tomcat.apache.org  
 2) Screen shot to download specific tomcat version: ![tomcat](https://github.com/PrasadSankrana/powwow-images/blob/master/tomcatdownload.png)
+3) To setup mysql workbench go to the link : https://dev.mysql.com/downloads/workbench/
+4)Screenshot to download specific mysql version : powwow-images/MysqlDownload.png 
