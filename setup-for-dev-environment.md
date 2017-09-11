@@ -63,6 +63,27 @@ Card Url :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4607994
 1.Select any front end ide of ur choise that supports angular js and HTML(css,js) as core domain. 
 2.Preferred choice  would be [PyCharm](https://www.jetbrains.com/pycharm/), [ATOM](https://atom.io/), [VC Code](https://code.visualstudio.com/download).
 
+***
+
+## Setting up git (version control)
+Card URL :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4609485
+
+1. Create an account in git hub, cause we are going to use it as a Version control software in powwow development.
+2. Install git for command line or an desktop app (suggestions command line). Configure the env.path and other essential features to make it run in cmd.
+3.Create a folder named powwow in any location and execute the command `git init`
+4.Create a new remote for the repository by executing command `git remote add origin https://github.com/PrasadSankrana/powwow-dev.git`
+5.If u execute `git remote -v ` u can see the remote and its urls.
+6. `git pull origin master` command will pull all the changes that are available in the repo origin.
+7. `git status` is going to show all the uncommited an unstashed changes in red color.
+8. `git add <file name>` will add those files to staging location. Now if `git status` is executed the those red colored files which are added will be shown in green color.
+9. `git commit -m "commit message"` is going to add the commits to the local branch.
+10. `git push origin master` command is going to push all the local changes (diff) to central or origin branch in repo.
+Note : if u could not push or get an 403 error then contact administrator and make sure that u have collaborator permissions in that particular repo.
+
+learn more about git at https://www.codecademy.com/learn/learn-git
+
+_Finished_ the basic steps to start with git and contribute in powwow.
+
 **Result**
 1. Maven project with the following file structure is created in workspace.
 
@@ -74,3 +95,4 @@ Card Url :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4607994
 
 3. Have FRONT-END IDE installed.
 
+4. You should be able to access the git bash or git from command line. Check for push and Pull permission on the configured branch (master).
