@@ -3,9 +3,9 @@
 ***
 
 ## DataBase
-**Database used : MySql**
-**Admin DB UserName : root**
-**Admin DB Password : 1234**
+* **Database used : MySql**
+* **Admin DB UserName : `root`**
+* **Admin DB Password : `1234`**
 
 ***
 
