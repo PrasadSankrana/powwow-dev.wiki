@@ -52,9 +52,16 @@ _Click Finish_
 ***
 
 ## Configuring and installing Mysql and workBench
+card url :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4608068
 1.By Following the guide lines in this link we step by step can install Mysql and workBench in local system https://dev.mysql.com/doc/workbench/en/wb-installing-windows.html
 
 ***
+
+## Installing the FrontEnd IDE
+Card Url :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4607994
+
+1.Select any front end ide of ur choise that supports angular js and HTML(css,js) as core domain. 
+2.Preferred choice  would be [PyCharm](https://www.jetbrains.com/pycharm/), [ATOM](https://atom.io/), [VC Code](https://code.visualstudio.com/download).
 
 **Result**
 1. Maven project with the following file structure is created in workspace.
@@ -64,3 +71,6 @@ _Click Finish_
 2. Mysql WorkBench need to be installed and can be opened to create a new server / New Db / New Tables and Query Operations
 
 ![sql server](https://content.screencast.com/users/dasamantarao.aditya/folders/Jing/media/3e179464-53cf-4d3e-80f0-1ec0a695da10/2017-09-12_0026.png)
+
+3. Have FRONT-END IDE installed.
+
