@@ -54,4 +54,4 @@ _Click Finish_
 **Result**
 1.Maven project with the following file structure is created in workspace.
 
-![File Structure](https://www.screencast.com/t/0jHO1fLG)
+![File Structure](https://content.screencast.com/users/dasamantarao.aditya/folders/Jing/media/b99bbad9-9608-4734-95af-178062f4594b/2017-09-12_0017.png)
