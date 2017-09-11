@@ -51,7 +51,16 @@ _Click Finish_
 
 ***
 
+## Configuring and installing Mysql and workBench
+1.By Following the guide lines in this link we step by step can install Mysql and workBench in local system https://dev.mysql.com/doc/workbench/en/wb-installing-windows.html
+
+***
+
 **Result**
-1.Maven project with the following file structure is created in workspace.
+1. Maven project with the following file structure is created in workspace.
 
 ![File Structure](https://content.screencast.com/users/dasamantarao.aditya/folders/Jing/media/b99bbad9-9608-4734-95af-178062f4594b/2017-09-12_0017.png)
+
+2. Mysql WorkBench need to be installed and can be opened to create a new server / New Db / New Tables and Query Operations
+
+![sql server](https://content.screencast.com/users/dasamantarao.aditya/folders/Jing/media/3e179464-53cf-4d3e-80f0-1ec0a695da10/2017-09-12_0026.png)
