@@ -1,13 +1,9 @@
 # Backend
 
-***
-
 ## DataBase
 * **Database used : MySql**
 * **Admin DB UserName : `root`**
 * **Admin DB Password : `1234`**
-
-***
 
 ## DataBase Design
 ### required tabel's and Attributes respectively
@@ -39,8 +35,6 @@ ChatRoom
 * senderVisibility
 * reciverVisibility
 * isRead
-
-***
 
 ## ER-Diagram
 _todo_
