@@ -12,27 +12,12 @@ The Requirements for development environment are as follow :
 7. These steps will make required changes as far as possible and good to go.
 
 ### Configuring the DB(Mysql) in application.properties file
-1. we need to have mysql and liquibase in pom.xml
-in applications.properties file need to include liquibase.change-log=classpath:liquibase/liquibase-changeLog.xml
-create a file liquibase-changeLog.xml in src/main/resources/liquibase(new_folder).
 
-Now in application properties the following changes go 
-
-	#This line tells Spring-boot to not create the database on its own and also makes the default H2 database to overRide
-	spring.jpa.hibernate.ddl-auto=none 
-
-	#This line enables you to login to H2 database through browser during development
-	spring.h2.console.enabled=true
-
-
-	#DataSource Url
-	spring.datasource.url= jdbc:mysql://localhost:3306/powwow?createDatabaseIfNotExist=true
-
-	#UserName for the data Source that the datasource.url property has
-	spring.datasource.username=root
-
-	#Password for the data Source that the datasource.url property has
-	spring.datasource.password=1234
+* Make the following changes in the `applications.properties`
+* UserName for the data Source that the datasource.url property has
+`spring.datasource.username=<your DB name>`
+* Password for the data Source that the datasource.url property has
+`spring.datasource.password=<your DB Password>`
 
 _TODO_
 
