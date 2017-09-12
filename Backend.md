@@ -34,31 +34,35 @@
 
 ## DataBase Design
 ### required tabel's and Attributes respectively
-user
+
+User
 * id
 * username
-* mailId
+* emailId
 * password
+* createdOn
+* active (default true)
 
-userProfile
+UserProfile
 * id
 * userID
-* NicName
+* nicName
+* about
 * age
 * sex
 	
 Contacts
 * id
-* UserProfileId
-* UserContactProfileId
-* createdDate
+* userId
+* contactUserId
+* createdOn
 	
 ChatRoom
 * Id
 * userId
-* Message
+* message
 * sendTo
-* creationDate
+* createdOn
 * senderVisibility
 * reciverVisibility
 * isRead
@@ -71,3 +75,4 @@ _todo_
 1. we are going to create DB entries for powwow using liquibase.
 2. Creating tables 
 http://www.liquibase.org/documentation/changes/create_table.html
+3. In code u can find this at liquibase-changeLog.xml in liquibase folder.
