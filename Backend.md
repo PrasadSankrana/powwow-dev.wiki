@@ -65,3 +65,9 @@ ChatRoom
 
 ## ER-Diagram
 _todo_
+
+## LiquiBase support for Database
+
+1. we are going to create DB entries for powwow using liquibase.
+2. Creating tables 
+http://www.liquibase.org/documentation/changes/create_table.html
