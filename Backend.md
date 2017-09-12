@@ -3,7 +3,7 @@
 ## Configuring the back-end
 
 1. we need to have mysql and liquibase in `pom.xml`
-2. In applications.properties file need to include `liquibase.change-log=classpath:liquibase/liquibase-changeLog.xml`
+2. In `applications.properties` file need to include `liquibase.change-log=classpath:liquibase/liquibase-changeLog.xml`
 3. Create a file `liquibase-changeLog.xml` in `src/main/resources/liquibase(new_folder)`.
 
 * Now in application properties the following changes go 
