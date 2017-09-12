@@ -23,6 +23,8 @@
 * Password for the data Source that the datasource.url property has
 `spring.datasource.password=1234`
 
+> It is a good practice to have a clear DB for a new build of spring project. so make sure that u have no db in ur local with name as `powwow`.
+
 ***
 
 ## DataBase
