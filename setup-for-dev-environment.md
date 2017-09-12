@@ -96,3 +96,19 @@ _Finished_ the basic steps to start with git and contribute in powwow.
 3. Have FRONT-END IDE installed.
 
 4. You should be able to access the git bash or git from command line. Check for push and Pull permission on the configured branch (master).
+
+***
+
+### If you are cloning from the git repository for the first time then follow these steps:
+
+# Cloning and opening the project
+1.In ur work-space create a new folder named `powwow`.
+2.Using cmd in the above file location run command `git init`
+3.execute the command `git remote add powwow https://github.com/PrasadSankrana/powwow-dev.git` to get the remote from our dev repo.
+4.execute the command `git pull origin master` to pull all the changes from the repo.
+5.Now open STS Ide and import a existing maven project.
+6.Before running a spring project make sure that u update the maven project.
+7.These steps will make required changes as far as possible and good to go.
+
+# Configuring the DB(Mysql) in application.properties file
+1. _todo_
