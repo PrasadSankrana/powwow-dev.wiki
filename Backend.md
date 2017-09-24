@@ -37,35 +37,35 @@
 
 User
 * id
-* username
-* emailId
+* user_name
+* email_id
 * password
-* createdOn
+* created_on
 * active (default true)
 
 UserProfile
 * id
-* userID
-* nicName
+* user_id
+* nic_name
 * about
 * age
 * sex
 	
 Contacts
 * id
-* userId
-* contactUserId
-* createdOn
+* user_id
+* contact_user_id
+* created_on
 	
 ChatRoom
 * Id
-* userId
+* user_id
 * message
-* sendTo
-* createdOn
-* senderVisibility
-* reciverVisibility
-* isRead
+* send_to
+* created_on
+* sender_visibility
+* reciver_visibility
+* is_read
 
 ## ER-Diagram
 _todo_
