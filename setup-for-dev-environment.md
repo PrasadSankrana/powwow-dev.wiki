@@ -6,7 +6,7 @@ The Requirements for development environment are as follow :
 1. In ur work-space create a new folder named `powwow`.
 2. Using cmd in the above file location run command `git init`
 3. execute the command `git remote add powwow https://github.com/PrasadSankrana/powwow-dev.git` to get the remote from our dev repo.
-4. execute the command `git pull origin master` to pull all the changes from the repo.
+4. execute the command `git pull powwow master` to pull all the changes from the repo.
 5. Now open STS Ide and import a existing maven project.
 6. Before running a spring project make sure that u update the maven project.
 7. These steps will make required changes as far as possible and good to go.
