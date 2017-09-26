@@ -1,5 +1,6 @@
 # Backend
-
+## Architecture of Backend 
+![Architecture png](https://github.com/PrasadSankrana/powwow-images/blob/master/Untitled.png)
 ## Configuring the back-end
 
 1. we need to have mysql and liquibase in `pom.xml`
