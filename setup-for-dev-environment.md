@@ -71,7 +71,7 @@ _Click Finish_
 ***
 
 ## Configuring and installing Mysql and workBench
-0. card url :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4608068.
+  card url :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4608068
 1. By Following the guide lines in this link we step by step can install Mysql and workBench in local system https://dev.mysql.com/doc/workbench/en/wb-installing-windows.html
 2. To start Mysql Server go to respective directory in command prompt and execute command, 
 for example: C:\Program Files (x86)\MySQL\MySQL Server 5.6\bin>mysqld 
