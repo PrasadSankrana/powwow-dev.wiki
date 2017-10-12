@@ -93,10 +93,10 @@ Card URL :: https://github.com/PrasadSankrana/powwow-dev/projects/2#card-4609485
 2. Install git for command line or an desktop app (suggestions command line). Configure the env.path and other essential features to make it run in cmd.
 2)a). If u are a first time user it is good to clone the whole repository 
 2)b). This is going to retain the original structure of the project into any directory. This is a single time process.
-`git clone https://github.com/PrasadSankrana/powwow-dev.git <destination-dir>`
-3.Create a folder named powwow in any location and execute the command `git init`
-4.Create a new remote for the repository by executing command `git remote add origin https://github.com/PrasadSankrana/powwow-dev.git`
-5.If u execute `git remote -v ` u can see the remote and its urls.
+`git clone https://github.com/PrasadSankrana/powwow-dev.git <destination-dir>`.
+3. Create a folder named powwow in any location and execute the command `git init`
+4. Create a new remote for the repository by executing command `git remote add origin https://github.com/PrasadSankrana/powwow-dev.git`
+5. If u execute `git remote -v ` u can see the remote and its urls.
 6. `git pull origin master` command will pull all the changes that are available in the repo origin.
 7. `git status` is going to show all the uncommited an unstashed changes in red color.
 8. `git add <file name>` will add those files to staging location. Now if `git status` is executed the those red colored files which are added will be shown in green color.
