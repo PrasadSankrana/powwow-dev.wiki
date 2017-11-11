@@ -60,7 +60,7 @@ Contacts
 	
 ChatRoom
 * Id
-* user_id
+* send_from
 * message
 * send_to
 * created_on
